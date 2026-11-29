@@ -72,6 +72,24 @@
         }
       ],
       "audio": "media/hidalgo/parque-cultural-hidalguense/audio.mp3"
+    },
+    {
+      "campus": "hidalgo",
+      "slug": "parque-hidalgo",
+      "title": "Paisaje sonoro del Parque Hidalgo",
+      "author": "Javier",
+      "kind": "Texto, imagen y sonido",
+      "text": [
+        "Entre los árboles y cantos de pájaros de este parque en Pachuca se escuchan ruidos fuertes, golpes, zumbidos y voces agitadas que rompen la calma.",
+        "Se siente como caminar por un lugar verde y tranquilo que de repente se llena de choques, personas corriendo, sonidos raros y movimiento rápido, mezclando la paz de la naturaleza con el bullicio y el cansancio de la calle."
+      ],
+      "images": [
+        {
+          "src": "media/hidalgo/parque-hidalgo/01.jpg",
+          "alt": "Portón de acceso al Parque Hidalgo, en blanco y negro, con árboles al fondo"
+        }
+      ],
+      "audio": "media/hidalgo/parque-hidalgo/audio.mp3"
     }
   ]
 }

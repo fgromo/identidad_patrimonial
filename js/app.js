@@ -72,8 +72,9 @@ function init(D){
     const words=$$("span",man);
     $("#cl").innerHTML=D.campuses.map((c,i)=>`<a class="cl" data-i="${i}" href="campus.html?c=${c.id}">${esc(c.name)}<sup>${pad2(projs(c.id).length)}/${pad2(c.expected)}</sup></a>`).join("");
     hoverList($("#campus"),D.campuses.map(c=>{const L=projs(c.id);const w=L.find(img0);return{tone:c.tone,img:w?img0(w):"",label:`${c.city} · ${L.length} de ${c.expected} proyectos`}}));
-    $("#pl").innerHTML=D.projects.length?rows(D.projects):'<p class="empty">Los primeros proyectos se publicarán pronto.</p>';
-    hoverList($("#proyectos"),peekP(D.projects));
+    const pick=[...D.projects].sort(()=>Math.random()-.5).slice(0,5); /* 5 proyectos al azar en cada visita */
+    $("#pl").innerHTML=pick.length?rows(pick):'<p class="empty">Los primeros proyectos se publicarán pronto.</p>';
+    hoverList($("#proyectos"),peekP(pick));
     const phrase="Patrimonio inmaterial — Texto · Imagen · Sonido — ";
     $("#m1").textContent=phrase.repeat(3);$("#m2").textContent=("Memoria · Oficios · Fiestas · Voces — ").repeat(4);
     const sec=$(".marq"),m1=$("#m1"),m2=$("#m2");
