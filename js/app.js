@@ -161,18 +161,18 @@ function wave(c){
 function player(host,src){
   const hexA=(h,a)=>{const n=parseInt(h.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`};
   host.innerHTML=`<div class="player"><audio preload="metadata" src="${esc(src)}"></audio><canvas class="wv" aria-label="Forma de onda; haz clic para avanzar"></canvas><div class="pl-row"><button class="pl-btn" type="button" aria-label="Reproducir">▶</button><span class="pl-time">0:00 / 0:00</span></div></div><p class="pl-cap">Audio del proyecto</p>`;
-  const a=$("audio",host),cv=$("canvas",host),btn=$("button",host),tm=$(".pl-time",host),ctx=cv.getContext("2d"),N=80;let peaks=null;
-  const draw=()=>{const w=cv.width,h=cv.height,p=a.duration?a.currentTime/a.duration:0,bw=w/N;ctx.clearRect(0,0,w,h);
+  const a=$("audio",host),cvs=$("canvas",host),btn=$("button",host),tm=$(".pl-time",host),ctx=cvs.getContext("2d"),N=80;let peaks=null;
+  const draw=()=>{const w=cvs.width,h=cvs.height,p=a.duration?a.currentTime/a.duration:0,bw=w/N;ctx.clearRect(0,0,w,h);
     for(let i=0;i<N;i++){const v=peaks?peaks[i]:.08,bh=Math.max(4,v*h*.92);ctx.fillStyle=i/N<p?cv("--cream"):hexA(cv("--cream"),.28);ctx.fillRect(i*bw+bw*.2,(h-bh)/2,bw*.6,bh)}
     tm.textContent=fmt(a.currentTime)+" / "+fmt(a.duration)};
-  const size=()=>{const d=Math.min(2,devicePixelRatio||1);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;draw()};
+  const size=()=>{const d=Math.min(2,devicePixelRatio||1);cvs.width=cvs.clientWidth*d;cvs.height=cvs.clientHeight*d;draw()};
   size();addEventListener("resize",size);
   let raf;const tick=()=>{draw();if(!a.paused)raf=requestAnimationFrame(tick)};
   btn.onclick=()=>a.paused?a.play():a.pause();
   a.onplay=()=>{btn.textContent="❚❚";btn.setAttribute("aria-label","Pausar");tick()};
   a.onpause=a.onended=()=>{btn.textContent="▶";btn.setAttribute("aria-label","Reproducir");cancelAnimationFrame(raf);draw()};
   a.onloadedmetadata=draw;
-  cv.onclick=e=>{const r=cv.getBoundingClientRect();if(a.duration){a.currentTime=(e.clientX-r.left)/r.width*a.duration;draw()}};
+  cvs.onclick=e=>{const r=cvs.getBoundingClientRect();if(a.duration){a.currentTime=(e.clientX-r.left)/r.width*a.duration;draw()}};
   fetch(src).then(r=>r.arrayBuffer()).then(b=>new (window.AudioContext||window.webkitAudioContext)().decodeAudioData(b)).then(buf=>{
     const d=buf.getChannelData(0),s=Math.floor(d.length/N),step=Math.max(1,s>>6);let pk=[],mx=0;
     for(let i=0;i<N;i++){let m=0;for(let j=i*s;j<(i+1)*s;j+=step)m=Math.max(m,Math.abs(d[j]));pk.push(m);mx=Math.max(mx,m)}
