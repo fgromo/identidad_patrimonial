@@ -56,16 +56,22 @@
   "projects": [
     {
       "campus": "hidalgo",
-      "slug": "proyecto-de-muestra",
-      "title": "Proyecto de muestra",
-      "author": "Autoría por definir",
+      "slug": "parque-cultural-hidalguense",
+      "title": "Parque Cultural Hidalguense",
+      "author": "Alejandro",
       "kind": "Texto, imagen y sonido",
       "text": [
-        "Este es un proyecto de muestra para probar la página. Aquí va el texto del inventario: qué elemento del patrimonio inmaterial se documentó, quién lo practica y por qué importa para la ciudad.",
-        "Cada párrafo es un elemento de la lista \"text\" en data/projects.json. Se pueden agregar los que hagan falta."
+        "El Parque Cultural Hidalguense, inaugurado el 13 de marzo de 2005, ha sido siempre un icono de Pachuca, gracias a su gran auditorio Gota de Plata y al gran mosaico \"Un Homenaje a la Mujer del Mundo\", obra del artista hidalguense Byron Gálvez.",
+        "El parque tuvo una remodelación y reabrió sus puertas el 11 de mayo de 2025, con nuevas instalaciones a su alrededor que rápidamente atrajeron a más gente. Se estima que cada día lo visitan unas 1640 personas, que realizan actividades como deportes y recreación; también cuenta con acceso y espacios para mascotas.",
+        "El concepto de este proyecto es atrapar estas actividades cotidianas mediante sus sonidos, e invitar al oyente a imaginar que camina por las instalaciones del parque, escuchando todo a su alrededor, para dar a entender la riqueza cultural que el parque ofrece."
       ],
-      "images": [],
-      "audio": "media/hidalgo/proyecto-de-muestra/audio.wav"
+      "images": [
+        {
+          "src": "media/hidalgo/parque-cultural-hidalguense/01.jpg",
+          "alt": "Explanada del Parque Cultural Hidalguense, Pachuca, en blanco y negro, con una persona sentada en primer plano y el auditorio al fondo"
+        }
+      ],
+      "audio": "media/hidalgo/parque-cultural-hidalguense/audio.mp3"
     }
   ]
 }
