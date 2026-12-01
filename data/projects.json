@@ -1,95 +1,697 @@
 {
-  "site": {
-    "name": "Identidad patrimonial",
-    "tagline": "Patrimonio inmaterial de cuatro ciudades, en texto, imagen y sonido",
-    "manifesto": "Toda ciudad conserva mucho más de lo que muestran sus monumentos: oficios, fiestas, formas de hablar, sonidos, sabores y prácticas cotidianas. Si nadie los registra ni los cuenta, pueden dejar de oírse, verse o contarse. Este sitio reúne los textos, las imágenes y los audios con que estudiantes de cuatro campus los registraron.",
-    "unit": "AV1003B · Producción de contenidos I: texto, imagen y sonido"
+ "site": {
+  "name": "Identidad patrimonial",
+  "tagline": "Patrimonio inmaterial de cuatro ciudades, en texto, imagen y sonido",
+  "manifesto": "Toda ciudad conserva mucho más de lo que muestran sus monumentos: oficios, fiestas, formas de hablar, sonidos, sabores y prácticas cotidianas. Si nadie los registra ni los cuenta, pueden dejar de oírse, verse o contarse. Este sitio reúne los textos, las imágenes y los audios con que estudiantes de cuatro campus los registraron.",
+  "unit": "AV1003B · Producción de contenidos I: texto, imagen y sonido"
+ },
+ "campuses": [
+  {
+   "id": "chihuahua",
+   "name": "Chihuahua",
+   "city": "Chihuahua",
+   "intro": "Entrelazados: fotografías, registros sonoros y relatos situados para reconocer los contrastes de la vida cotidiana de Chihuahua.",
+   "tone": "#625D59",
+   "reto": "Entrelazados. Identidad y patrimonio a través de la fotografía, el sonido e historias situadas en la ciudad de Chihuahua.",
+   "partner": "Casa Chihuahua, Centro de Patrimonio Cultural"
   },
-  "campuses": [
+  {
+   "id": "cuernavaca",
+   "name": "Cuernavaca",
+   "city": "Cuernavaca",
+   "intro": "Reconociendo Cuernavaca: recorridos por lugares emblemáticos de la ciudad, registrados en imagen fija, imagen en movimiento y sonido.",
+   "tone": "#6F7C7D",
+   "reto": "Reconociendo Cuernavaca. Producto audiovisual, experimental y contemplativo, de espacios de la ciudad.",
+   "partner": "El Colegio de Morelos y La Tallera Siqueiros"
+  },
+  {
+   "id": "hidalgo",
+   "name": "Hidalgo",
+   "city": "Pachuca",
+   "intro": "Los sonidos de Pachuca, cuarta edición: paisajes sonoros de lugares emblemáticos de la ciudad, con registro de campo, fotografía y bitácora.",
+   "tone": "#8E847B",
+   "reto": "Los sonidos de Pachuca. Paisajes sonoros de lugares emblemáticos, montados en un sitio web público.",
+   "partner": "Dirección General de Patrimonio Cultural, Secretaría de Cultura del Estado de Hidalgo",
+   "event": "Miércoles 2 de diciembre, 10 am · Foro Cultural Efrén Rebolledo",
+   "link": {
+    "label": "Ediciones anteriores",
+    "url": "https://sites.google.com/tec.mx/los-sonidos-de-pachuca"
+   }
+  },
+  {
+   "id": "laguna",
+   "name": "Laguna",
+   "city": "Torreón y Gómez Palacio",
+   "intro": "La Laguna resuena: relatos e imágenes del patrimonio arquitectónico, las tradiciones y la gastronomía de la Comarca Lagunera.",
+   "tone": "#A89B80",
+   "reto": "La Laguna resuena. Relatos e imágenes de nuestro patrimonio.",
+   "partner": "Grupo Radio Estéreo Mayrán (GREM) y Museo de la Revolución",
+   "event": "Inauguración de la exposición: 2 de diciembre, 7 pm · Museo de la Revolución"
+  }
+ ],
+ "projects": [
+  {
+   "campus": "hidalgo",
+   "slug": "vibracion-cultural",
+   "title": "Vibración cultural",
+   "author": "Alejandro",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "El Parque Cultural Hidalguense, inaugurado el 13 de marzo de 2005, ha sido siempre un icono de Pachuca, gracias a su gran auditorio Gota de Plata y al gran mosaico «Un Homenaje a la Mujer del Mundo», obra del artista hidalguense Byron Gálvez.",
+    "El parque tuvo una remodelación y reabrió sus puertas el 11 de mayo de 2025, con nuevas instalaciones a su alrededor que rápidamente atrajeron a más gente. Se estima que cada día lo visitan unas 1640 personas, que realizan actividades como deportes y recreación; también cuenta con acceso y espacios para mascotas.",
+    "El concepto de este proyecto es atrapar estas actividades cotidianas mediante sus sonidos, e invitar al oyente a imaginar que camina por las instalaciones del parque, escuchando todo a su alrededor, para dar a entender la riqueza cultural que el parque ofrece."
+   ],
+   "images": [
     {
-      "id": "chihuahua",
-      "name": "Chihuahua",
-      "city": "Chihuahua",
-      "expected": 2,
-      "intro": "Entrelazados: fotografías, registros sonoros y relatos situados para reconocer los contrastes de la vida cotidiana de Chihuahua.",
-      "tone": "#625D59",
-      "reto": "Entrelazados. Identidad y patrimonio a través de la fotografía, el sonido e historias situadas en la ciudad de Chihuahua.",
-      "partner": "Casa Chihuahua, Centro de Patrimonio Cultural"
-    },
-    {
-      "id": "cuernavaca",
-      "name": "Cuernavaca",
-      "city": "Cuernavaca",
-      "expected": 8,
-      "intro": "Reconociendo Cuernavaca: recorridos por lugares emblemáticos de la ciudad, registrados en imagen fija, imagen en movimiento y sonido.",
-      "tone": "#6F7C7D",
-      "reto": "Reconociendo Cuernavaca. Producto audiovisual, experimental y contemplativo, de espacios de la ciudad.",
-      "partner": "El Colegio de Morelos y La Tallera Siqueiros"
-    },
-    {
-      "id": "hidalgo",
-      "name": "Hidalgo",
-      "city": "Pachuca",
-      "expected": 7,
-      "intro": "Los sonidos de Pachuca, cuarta edición: paisajes sonoros de lugares emblemáticos de la ciudad, con registro de campo, fotografía y bitácora.",
-      "tone": "#8E847B",
-      "reto": "Los sonidos de Pachuca. Paisajes sonoros de lugares emblemáticos, montados en un sitio web público.",
-      "partner": "Dirección General de Patrimonio Cultural, Secretaría de Cultura del Estado de Hidalgo",
-      "event": "Miércoles 2 de diciembre, 10 am · Foro Cultural Efrén Rebolledo",
-      "link": {
-        "label": "Ediciones anteriores",
-        "url": "https://sites.google.com/tec.mx/los-sonidos-de-pachuca"
-      }
-    },
-    {
-      "id": "laguna",
-      "name": "Laguna",
-      "city": "Torreón y Gómez Palacio",
-      "expected": 5,
-      "intro": "La Laguna resuena: relatos e imágenes del patrimonio arquitectónico, las tradiciones y la gastronomía de la Comarca Lagunera.",
-      "tone": "#A89B80",
-      "reto": "La Laguna resuena. Relatos e imágenes de nuestro patrimonio.",
-      "partner": "Grupo Radio Estéreo Mayrán (GREM) y Museo de la Revolución",
-      "event": "Inauguración de la exposición: 2 de diciembre, 7 pm · Museo de la Revolución"
+     "src": "media/hidalgo/vibracion-cultural/01.jpg",
+     "alt": "Explanada del Parque Cultural Hidalguense, Pachuca"
     }
-  ],
-  "projects": [
+   ],
+   "audio": "media/hidalgo/vibracion-cultural/audio.mp3"
+  },
+  {
+   "campus": "hidalgo",
+   "slug": "detras-del-ruido",
+   "title": "Detrás del ruido",
+   "author": "Alexis",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "La central de autobuses y la central de abastos de Pachuca son dos lugares importantes para el movimiento y la actividad diaria de la ciudad. La central de autobuses es el lugar donde llegan y salen autobuses que transportan pasajeros hacia distintos municipios, ciudades y estados del país, y es un punto de encuentro para viajeros, trabajadores y familias. La central de abastos, por su parte, es un espacio comercial dedicado a la compra y distribución de alimentos, prendas y distintos tipos de mercancías, donde se reúnen comerciantes, proveedores y compradores.",
+    "Aunque tienen funciones diferentes, ambos sitios conectan personas, lugares y productos. Además, forman parte de la vida cotidiana de Pachuca, pues en ellos se concentra un constante movimiento de personas, transporte, comercio y sonidos que son parte de la identidad de la ciudad."
+   ],
+   "images": [
     {
-      "campus": "hidalgo",
-      "slug": "parque-cultural-hidalguense",
-      "title": "Parque Cultural Hidalguense",
-      "author": "Alejandro",
-      "kind": "Texto, imagen y sonido",
-      "text": [
-        "El Parque Cultural Hidalguense, inaugurado el 13 de marzo de 2005, ha sido siempre un icono de Pachuca, gracias a su gran auditorio Gota de Plata y al gran mosaico \"Un Homenaje a la Mujer del Mundo\", obra del artista hidalguense Byron Gálvez.",
-        "El parque tuvo una remodelación y reabrió sus puertas el 11 de mayo de 2025, con nuevas instalaciones a su alrededor que rápidamente atrajeron a más gente. Se estima que cada día lo visitan unas 1640 personas, que realizan actividades como deportes y recreación; también cuenta con acceso y espacios para mascotas.",
-        "El concepto de este proyecto es atrapar estas actividades cotidianas mediante sus sonidos, e invitar al oyente a imaginar que camina por las instalaciones del parque, escuchando todo a su alrededor, para dar a entender la riqueza cultural que el parque ofrece."
-      ],
-      "images": [
-        {
-          "src": "media/hidalgo/parque-cultural-hidalguense/01.jpg",
-          "alt": "Explanada del Parque Cultural Hidalguense, Pachuca, en blanco y negro, con una persona sentada en primer plano y el auditorio al fondo"
-        }
-      ],
-      "audio": "media/hidalgo/parque-cultural-hidalguense/audio.mp3"
+     "src": "media/hidalgo/detras-del-ruido/01.jpg",
+     "alt": "Central de abastos",
+     "caption": "Central de abastos"
     },
     {
-      "campus": "hidalgo",
-      "slug": "parque-hidalgo",
-      "title": "Paisaje sonoro del Parque Hidalgo",
-      "author": "Javier",
-      "kind": "Texto, imagen y sonido",
-      "text": [
-        "Entre los árboles y cantos de pájaros de este parque en Pachuca se escuchan ruidos fuertes, golpes, zumbidos y voces agitadas que rompen la calma.",
-        "Se siente como caminar por un lugar verde y tranquilo que de repente se llena de choques, personas corriendo, sonidos raros y movimiento rápido, mezclando la paz de la naturaleza con el bullicio y el cansancio de la calle."
-      ],
-      "images": [
-        {
-          "src": "media/hidalgo/parque-hidalgo/01.jpg",
-          "alt": "Portón de acceso al Parque Hidalgo, en blanco y negro, con árboles al fondo"
-        }
-      ],
-      "audio": "media/hidalgo/parque-hidalgo/audio.mp3"
+     "src": "media/hidalgo/detras-del-ruido/02.jpg",
+     "alt": "Central de autobuses",
+     "caption": "Central de autobuses"
     }
-  ]
+   ],
+   "audio": "media/hidalgo/detras-del-ruido/audio.mp3"
+  },
+  {
+   "campus": "hidalgo",
+   "slug": "detras-de-las-canchas",
+   "title": "El pasado y el presente detrás de las canchas",
+   "author": "Erick",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Este proyecto explora la historia del Club Universitario Real del Monte, un lugar que guarda parte de la historia de Pachuca. Desde 1555, este espacio funcionaba como una mina, donde la extracción de plata formaba parte de una de las actividades más importantes de la región.",
+    "Con el paso del tiempo, el lugar tuvo una gran transformación: en 2007 la Universidad Autónoma del Estado de Hidalgo lo compró y lo convirtió en un club deportivo. Además, tiene un valor especial para el deporte, pues es reconocido como el primer lugar donde se jugó tenis en México."
+   ],
+   "images": [
+    {
+     "src": "media/hidalgo/detras-de-las-canchas/01.jpg",
+     "alt": "Club Universitario Real del Monte, Pachuca"
+    },
+    {
+     "src": "media/hidalgo/detras-de-las-canchas/02.jpg",
+     "alt": "Club Universitario Real del Monte, Pachuca"
+    }
+   ],
+   "audio": "media/hidalgo/detras-de-las-canchas/audio.mp3"
+  },
+  {
+   "campus": "hidalgo",
+   "slug": "ecos-de-un-tiempo-presente",
+   "title": "Ecos de un tiempo presente",
+   "author": "Heli",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "El Ex Convento de San Francisco de Asís, ubicado en Pachuca de Soto, Hidalgo, es un recinto que resguarda parte de la historia de la ciudad. Actualmente, sus espacios albergan museos, galerías, exposiciones y actividades culturales, y en ellos el pasado y el presente conviven entre sus muros.",
+    "En este paisaje sonoro recorremos esa convivencia a través de las campanas, las voces durante la misa, la música, las representaciones teatrales, la naturaleza y los distintos sonidos que nos acercan a las experiencias que ocurren en el recinto. Cada uno permite descubrir que el Ex Convento no es solamente un espacio histórico, sino un lugar que sigue vivo, transformándose y construyendo nuevas memorias."
+   ],
+   "images": [
+    {
+     "src": "media/hidalgo/ecos-de-un-tiempo-presente/01.jpg",
+     "alt": "Ex Convento de San Francisco de Asís, Pachuca"
+    }
+   ],
+   "audio": "media/hidalgo/ecos-de-un-tiempo-presente/audio.mp3"
+  },
+  {
+   "campus": "hidalgo",
+   "slug": "parque-hidalgo",
+   "title": "Paisaje sonoro del Parque Hidalgo",
+   "author": "Javier",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Entre los árboles y cantos de pájaros de este parque en Pachuca se escuchan ruidos fuertes, golpes, zumbidos y voces agitadas que rompen la calma.",
+    "Se siente como caminar por un lugar verde y tranquilo que de repente se llena de choques, personas corriendo, sonidos raros y movimiento rápido, mezclando la paz de la naturaleza con el bullicio y el cansancio de la calle."
+   ],
+   "images": [
+    {
+     "src": "media/hidalgo/parque-hidalgo/01.jpg",
+     "alt": "Parque Hidalgo, Pachuca"
+    },
+    {
+     "src": "media/hidalgo/parque-hidalgo/02.jpg",
+     "alt": "Parque Hidalgo, Pachuca"
+    }
+   ],
+   "audio": "media/hidalgo/parque-hidalgo/audio.mp3"
+  },
+  {
+   "campus": "hidalgo",
+   "slug": "de-las-horas-a-las-voces",
+   "title": "De las horas a las voces",
+   "author": "Miranda",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Un recorrido por dos espacios representativos de Pachuca: el Reloj Monumental y el Mercado de Barreteros. Las campanadas y la melodía del reloj dan inicio a esta experiencia, que continúa entre los sonidos de las calles hasta llegar al mercado. Ahí, las conversaciones, las ofertas, las compras y las voces de los comerciantes dan forma a su ambiente.",
+    "A través de estos sonidos se busca registrar cómo se viven y se escuchan actualmente estos lugares. Una pequeña memoria de su día a día, para conservar aquellos sonidos que, aunque hoy parecen cotidianos, también pueden cambiar con el paso del tiempo."
+   ],
+   "images": [
+    {
+     "src": "media/hidalgo/de-las-horas-a-las-voces/01.jpg",
+     "alt": "Reloj Monumental, Pachuca"
+    },
+    {
+     "src": "media/hidalgo/de-las-horas-a-las-voces/02.jpg",
+     "alt": "Mercado de Barreteros, Pachuca"
+    },
+    {
+     "src": "media/hidalgo/de-las-horas-a-las-voces/03.jpg",
+     "alt": "Mercado de Barreteros, Pachuca"
+    }
+   ],
+   "audio": "media/hidalgo/de-las-horas-a-las-voces/audio.mp3"
+  },
+  {
+   "campus": "hidalgo",
+   "slug": "la-pasion-que-nos-une",
+   "title": "La pasión que nos une",
+   "author": "Paola",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Mi proyecto consiste en la creación de un paisaje sonoro que busca representar la experiencia de estar en un estadio de fútbol, específicamente durante un partido del Pachuca. A través de la grabación de distintos sonidos, como las porras, los gritos de los aficionados, el ambiente del estadio y expresiones, busqué transmitir la emoción, la energía y la identidad que se viven en este espacio.",
+    "Mediante la edición de audio trabajé en la limpieza de los sonidos, la reducción del viento y la integración de los diferentes clips, procurando que cada elemento se escuchara con claridad y que, al mismo tiempo, pudiera conservar la sensación de estar presente en el estadio."
+   ],
+   "images": [
+    {
+     "src": "media/hidalgo/la-pasion-que-nos-une/01.jpg",
+     "alt": "Estadio durante un partido del Pachuca"
+    }
+   ],
+   "audio": "media/hidalgo/la-pasion-que-nos-une/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "paginas-y-tazas",
+   "title": "Páginas y tazas",
+   "author": "Jaime",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Recorremos el centro de Torreón con mil pendientes en la cabeza, atrapados en el ruido comercial y el ritmo de la calle. Sin embargo, escondidos entre el ajetreo, existen refugios donde basta con cruzar una puerta y escuchar una campanilla para entrar a otro mundo. Te recibe el aroma amargo pero reconfortante del café recién molido, capaz de frenarte en seco frente a estanterías en las que, por más que te fijes en el mismo rincón, siempre aparecen más historias.",
+    "A diferencia de otros lugares a los que uno entra para pedir algo rápido y salir corriendo, estas «cafebrerías» invitan a quedarse, hojear una novela y desconectarse de la pantalla. Entre libros y tazas, terminas charlando con alguien sobre una lectura o la vida misma, sintiéndote más vivo que nunca, hasta que te dan ganas de soltar la prisa y quedarte un ratito más."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/paginas-y-tazas/01.jpg",
+     "alt": "Leyendo en calor",
+     "caption": "Leyendo en calor"
+    },
+    {
+     "src": "media/laguna/paginas-y-tazas/02.jpg",
+     "alt": "Sinfonía",
+     "caption": "Sinfonía"
+    },
+    {
+     "src": "media/laguna/paginas-y-tazas/03.jpg",
+     "alt": "Un café y jazz en Sinfonía",
+     "caption": "Un café y jazz en Sinfonía"
+    }
+   ],
+   "audio": "media/laguna/paginas-y-tazas/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "huele-a-tarde",
+   "title": "Huele a tarde",
+   "author": "Jaime",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "En la Laguna muchos vivimos de manera apresurada, pero hay algo en el olor a masa recién horneada que se escapa a la banqueta que nunca falla en hacernos sentir incontrolablemente felices, deteniéndonos en seco. Pasar a la panificadora ya se ha vuelto un ritual diario indispensable, especialmente cuando tomamos la charola y escuchamos el tintineo de las pinzas para elegir ya sea el pan francés, para los lonches, o las clásicas orejas y conchas para el postre, que acompañan el café de la tarde.",
+    "Llevar pan caliente a casa se ha vuelto una costumbre sencillísima que sostiene el convivio diario en la Laguna. Tanto que basta con que amanezca nublado o caiga tantita lluvia para que las charolas se vacíen en minutos, como si toda la ciudad tuviera el mismo antojo."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/huele-a-tarde/01.jpg",
+     "alt": "Pan",
+     "caption": "Pan"
+    }
+   ],
+   "audio": "media/laguna/huele-a-tarde/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "mira-hacia-arriba",
+   "title": "Mira hacia arriba",
+   "author": "Jaime",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Caminar por el Centro Histórico de Torreón hoy en día es casi siempre hacerlo con los ojos cerrados, tan absortos en pendientes. Pasamos frente a la esquina de Matamoros y Galeana recorriendo los mismos tramos, tan sumidos en la prisa que parece que simplemente aparecemos en nuestros destinos, sin siquiera levantar la vista para notar el edificio que se alza en medio de la ciudad. El Teatro Isauro Martínez ha permanecido desde 1930, guardando el impulso de una joven ciudad empeñada en levantar un refugio cultural en medio de un desierto, con murales de Salvador Tarazona y detalles en continuo silencio.",
+    "Pero lo que realmente importa es aquella costumbre casi olvidada de cruzar sus puertas y sentarse en una sala oscura a compartir una historia en común. Durante un tiempo ir al Isauro era un ritual cotidiano, para el que uno se arreglaba y que nos hacía sentirnos dueños del recinto. Hoy preferimos quedarnos mirando aquella pantalla que siempre llevamos en el bolsillo. Al entrar y sentir el suave crujido de la madera bajo nuestros pies, el tiempo parece detenerse, como si no hubiera más prisa."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/mira-hacia-arriba/01.jpg",
+     "alt": "Fachada del Teatro Isauro Martínez, Torreón",
+     "caption": "Voltea hacia arriba"
+    }
+   ],
+   "audio": "media/laguna/mira-hacia-arriba/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "los-cantos-de-la-laguna",
+   "title": "Los cantos de la Laguna",
+   "author": "Jorge",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "El canto cardenche es un estilo de música rural muy emblemático en la región de la Laguna. En Torreón, este se suele encontrar en zonas rurales, y es generalmente una tradición que se lleva a cabo por generaciones más viejas y que se pasa a las nuevas generaciones en donde se canta.",
+    "El canto en sí consiste en una armonía de voces sin apoyo instrumental; toda la canción se canta solamente a cappella. Existen pocas grabaciones por el hecho de ser un estilo proveniente de la zona más rural de la Laguna, y porque es un género musical en peligro de extinción, pero en las que hay se pueden apreciar las características únicas de las canciones.",
+    "Es común que las canciones consistan en un grupo de campesinos armonizando una melodía lenta acompañada de una letra melancólica, usualmente sobre temas como el desamor o la pérdida. Aunque a algunos les parezca una armonía algo curiosa, o incluso graciosa, el canto cardenche tiene un significado profundamente especial para estas comunidades de la Laguna."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/los-cantos-de-la-laguna/01.jpg",
+     "alt": "Poema sobre el canto cardenche, sobre papel envejecido",
+     "caption": "El canto cardenche"
+    }
+   ],
+   "audio": "media/laguna/los-cantos-de-la-laguna/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "el-historico-museo-arocena",
+   "title": "El histórico Museo Arocena",
+   "author": "Jorge",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "El Museo Arocena es uno de los lugares más reconocibles del centro de Torreón. Está justo enfrente de la Plaza de Armas, un lugar donde mucha gente va a pasar la tarde o a vender productos, y contiene una gran colección de obras de arte y objetos artísticos y culturales, además de un legado histórico bastante interesante.",
+    "Originalmente, al museo se le conocía como el Casino de la Laguna; era un lugar muy distinto al que es hoy. El edificio, diseñado con toques neoclásicos por un arquitecto francés, servía, entre otras cosas, como lugar para eventos sociales. No fue hasta su cierre y luego su restauración que se reinauguró como el Museo Arocena, con la colección de las hermanas Arocena.",
+    "El nombre Arocena es importante en la Laguna por Rafael Arocena y Arbide, quien tuvo una gran influencia en el desarrollo de la ciudad con sus aportaciones en la venta de algodón. Sus hijas, con el dinero de su padre, viajaron por el resto de México y por Europa y reunieron una colección de arte medieval, neoclásico y renacentista, que años después se exhibió al público y que finalmente sería la colección del actual Museo Arocena."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/el-historico-museo-arocena/01.jpg",
+     "alt": "Fachada del Museo Arocena, Torreón",
+     "caption": "El histórico Museo Arocena"
+    }
+   ],
+   "audio": "media/laguna/el-historico-museo-arocena/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "el-agradecimiento-de-la-reliquia",
+   "title": "El agradecimiento de la reliquia",
+   "author": "Jorge",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "San Judas Tadeo es conocido como el santo patrono de los casos imposibles. Así mismo, se le conoce como el santo patrono de México, nuestra nación. En la Laguna, la religión y la cultura se juntan de una manera muy interesante para celebrarse juntas; se organiza lo que se conoce como la reliquia.",
+    "La reliquia es una actividad en comunidad donde se reza un rosario y se le reza a San Judas Tadeo, por ahí de las fechas de noviembre y diciembre, por las festividades del santo y de la Virgen de Guadalupe. Después de rezar, se sirve la comida que tradicionalmente se prepara.",
+    "El alimento consiste en asado de carne de puerco, simbolizando la comida del cuerpo, y siete sopas secas, como el arroz y la pasta, para simbolizar la comida del alma. Al ofrecer esta comida, se hace un compromiso de no cometer ninguno de los siete pecados capitales.",
+    "La reliquia es un gran ejemplo del enlace entre religión y cultura para formar un agradecimiento y una conexión espiritual en comunidad que solo se encuentra en la región de la Laguna. Es una tradición que demuestra cómo la región vive la fe y sus tradiciones."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/el-agradecimiento-de-la-reliquia/01.jpg",
+     "alt": "Reliquia: alimento",
+     "caption": "Reliquia: alimento"
+    },
+    {
+     "src": "media/laguna/el-agradecimiento-de-la-reliquia/02.jpg",
+     "alt": "Reliquia: convivencia",
+     "caption": "Reliquia: convivencia"
+    }
+   ],
+   "audio": "media/laguna/el-agradecimiento-de-la-reliquia/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "domingos-de-vivir",
+   "title": "Domingos de vivir",
+   "author": "Fer",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Un evento que poco a poco fue adquiriendo importancia y fama en la comarca lagunera: los domingos de danzón son de los eventos más bellos que tiene la región. No solo preservan la tradición nacional de bailar cada que surge la oportunidad, sino que mantienen saludables y activos a los adultos mayores de la comunidad. Las memorias e historias que salen de cada pieza son garantizadas, inigualables."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/domingos-de-vivir/01.jpg",
+     "alt": "Domingos de vivir",
+     "caption": "Domingos de vivir"
+    }
+   ],
+   "audio": "media/laguna/domingos-de-vivir/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "pan-del-frances",
+   "title": "Pan del francés",
+   "author": "Fer",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Oficialmente patrimonio cultural, nuestro pan de cada día (literalmente), el pan francés es nuestra constante como laguneros. La localidad incluso lo bautizó, pero ¿en verdad sabemos de dónde viene el nombre?",
+    "Es mucho más simple de lo que pareciera. Inspirado en la baguette de Francia, un panadero francés creó el pan en La Laguna, y se le llamó de tal manera pues era la creación del francés. La importancia de esta pieza es tal que se ha esparcido por el país, pero bajo el nombre «pan lagunero» o «pan francés lagunero», perdiendo ese toque hogareño que tiene solo en casa."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/pan-del-frances/01.jpg",
+     "alt": "Pan del francés",
+     "caption": "Pan del francés"
+    }
+   ],
+   "audio": "media/laguna/pan-del-frances/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "las-paredes-que-te-abrazan",
+   "title": "Las paredes que te abrazan",
+   "author": "Fer",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Inaugurado el 15 de septiembre de 1932, el estadio Revolución destaca hasta la fecha por ser uno de los primeros estadios en México donde se jugó con alumbrado artificial, además de su fachada original de 1932, conservada pese a remodelaciones. Es un espacio deportivo que funciona como memoria colectiva. No tienes que ser fan del beisbol o siquiera entenderlo para disfrutar tu visita. Ha albergado incluso conciertos para quienes no son fanáticos de los deportes, pero solo tienes que pisarlo para llevarte una historia."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/las-paredes-que-te-abrazan/01.jpg",
+     "alt": "Fachada del estadio Revolución, Torreón",
+     "caption": "Las paredes que te abrazan"
+    }
+   ],
+   "audio": "media/laguna/las-paredes-que-te-abrazan/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "dulces-tradicionales",
+   "title": "Dulces tradicionales",
+   "author": "Mafer",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Los dulces tradicionales, aunque no lo parezcan, están presentes y forman parte del patrimonio inmaterial de Torreón. Son uno de esos elementos que, aunque muchas personas no lo crean, son importantes y forman parte de la vida de muchas personas. En mi caso, hablando de De La Garza Dulces Finos, comenzó como una idea y un emprendimiento, pero ahora es una empresa que se encarga de dar a conocer y comercializar sus dulces de leche.",
+    "Al visitar esta empresa, no solo aprendí sobre su elaboración, sino también que las personas encargadas son gente dedicada, que realiza su trabajo con esmero y alegría, y que ofrece a las personas un hermoso y delicioso recuerdo de las recetas de la abuela.",
+    "Las fotografías que tomé muestran los diferentes tipos de dulces que ofrece y elabora la empresa. Hablar sobre las tradiciones no solo significa hablar de la parte cultural, ya que la gastronomía también forma una gran parte de ellas y deja recuerdos especiales en las personas."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/dulces-tradicionales/01.jpg",
+     "alt": "Dulces: el sabor de nuestros recuerdos",
+     "caption": "Dulces: el sabor de nuestros recuerdos"
+    },
+    {
+     "src": "media/laguna/dulces-tradicionales/02.jpg",
+     "alt": "Mezcla de dulces: recordando la leche de mi abuelita",
+     "caption": "Mezcla de dulces: recordando la leche de mi abuelita"
+    }
+   ],
+   "audio": "media/laguna/dulces-tradicionales/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "museo-de-la-revolucion",
+   "title": "Museo de la Revolución",
+   "author": "Mafer",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Uno de los patrimonios inmateriales más representativos de Torreón es el Museo de la Revolución. A pesar de los años, mantiene viva gran parte de nuestra historia y, sobre todo, conserva los recuerdos que nos hacen ser Torreón. Es uno de los lugares más bonitos que he visitado, con personas increíbles que lo cuidan y mantienen como si fuera su propio hogar. Muy poco se habla de este museo, pero considero que es uno de los lugares más lindos y cuidados de La Laguna.",
+    "Este lugar no solo conmemora momentos históricos, sino que también resguarda objetos del pasado que representaban un gran valor. Nos cuenta una historia de lucha y de momentos tanto de victoria como de dolor. Son acontecimientos que tal vez damos por sentado, pero que, gracias a ellos, nuestra vida cotidiana cuenta con muchas cosas que benefician a La Laguna.",
+    "Disfruté mucho la experiencia de tomar fotografías y estar presente en este lugar. En particular, la fotografía que tomé fue mi favorita porque representa un momento en el que puedes conectar con la imagen y darte cuenta de que no es solo un lugar, sino una memoria que guardamos en nuestro pasado y en nuestros corazones."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/museo-de-la-revolucion/01.jpg",
+     "alt": "Museo: memoria de nuestra historia",
+     "caption": "Museo: memoria de nuestra historia"
+    }
+   ],
+   "audio": "media/laguna/museo-de-la-revolucion/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "peregrinaciones",
+   "title": "Peregrinaciones",
+   "author": "Mafer",
+   "kind": "Texto, imagen y sonido",
+   "text": [
+    "Empezaré explicando por qué escogí las peregrinaciones. Aunque no soy de la religión católica, es una de las tradiciones de Torreón que más disfruto. Ver cómo las personas salen y entregan toda su alegría y energía a la Virgen de Guadalupe es algo hermoso. Escuchar la música y los tambores es algo muy representativo de La Laguna.",
+    "Mi parte favorita es ver a los danzantes, quienes, aunque parecen realizar una práctica llena de felicidad y alegría, en realidad dedican tiempo y esfuerzo para practicar cada semana y aprender lo necesario para presentar estas danzas. Por eso considero que es un trabajo digno de admirar por parte de la comunidad lagunera.",
+    "Fui a ver las peregrinaciones no solo por este proyecto, sino porque realmente es algo hermoso que llena mi corazón de felicidad, en especial por la manera en que las personas danzan y llenan de música y alegría la ciudad. También escogí a los mariachis, que, aunque no son tan representativos de La Laguna, considero que la música mexicana es una de las expresiones culturales más importantes.",
+    "Por último, escogí la fotografía de la danzante porque, además de que su vestimenta es típica de La Laguna, representa el esfuerzo y la dedicación de la comunidad, así como lo bello que puede ser danzar y expresar la devoción hacia su religión."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/peregrinaciones/01.jpg",
+     "alt": "Danzante: pasos de libertad y amor",
+     "caption": "Danzante: pasos de libertad y amor"
+    },
+    {
+     "src": "media/laguna/peregrinaciones/02.jpg",
+     "alt": "Mariachis: caminos de fe y esperanza",
+     "caption": "Mariachis: caminos de fe y esperanza"
+    }
+   ],
+   "audio": "media/laguna/peregrinaciones/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "viviendo-de-sabores",
+   "title": "Viviendo de sabores",
+   "author": "Yan",
+   "kind": "Elemento gastronómico · texto, imagen y sonido",
+   "text": [
+    "Las protagonistas de esta primera categoría son las gorditas, un platillo tradicional de La Laguna, hechas con masa de harina de trigo y rellenas de diferentes guisos. Para las fotos retraté los elementos que se utilizan para el platillo, además de su esplendor ya en la mesa.",
+    "En la cápsula, deseé representar cómo los sentidos tienen memoria: cómo la comida puede formar recuerdos y devolvernos a ciertos momentos solo con su sabor."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/viviendo-de-sabores/01.jpg",
+     "alt": "El sabor de la memoria",
+     "caption": "El sabor de la memoria"
+    },
+    {
+     "src": "media/laguna/viviendo-de-sabores/02.jpg",
+     "alt": "Los colores del sabor",
+     "caption": "Los colores del sabor"
+    }
+   ],
+   "audio": "media/laguna/viviendo-de-sabores/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "historia-para-el-futuro",
+   "title": "Historia para el futuro",
+   "author": "Yan",
+   "kind": "Elemento arquitectónico · texto, imagen y sonido",
+   "text": [
+    "En la segunda categoría investigué acerca de la Casa Mudéjar, un edificio que funciona como centro cultural y que fue construido en 1907. En las fotos tomé la parte exterior y el patio interior, buscando que el encuadre se mantuviera en los arcos y acabados, y reflejara lo bello de la arquitectura orientalista del lugar.",
+    "En la cápsula busqué explicar cómo el conjunto de culturas forma a la ciudad de Torreón, y cómo un lugar puede pertenecernos por el hecho de existir en nuestro lugar natal."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/historia-para-el-futuro/01.jpg",
+     "alt": "Patio interior de la Casa Mudéjar, Torreón",
+     "caption": "Arcos y recuerdos"
+    },
+    {
+     "src": "media/laguna/historia-para-el-futuro/02.jpg",
+     "alt": "Fachada de la Casa Mudéjar, Torreón",
+     "caption": "Muros que hablan"
+    }
+   ],
+   "audio": "media/laguna/historia-para-el-futuro/audio.mp3"
+  },
+  {
+   "campus": "laguna",
+   "slug": "generaciones-que-trascienden",
+   "title": "Generaciones que trascienden",
+   "author": "Yan",
+   "kind": "Elemento cultural · texto, imagen y sonido",
+   "text": [
+    "Para esta última categoría (pero no menos importante) me centré en un elemento cultural de la ciudad, un oficio que se ha dado aquí gracias al pan francés: el lonchero. Visité una lonchería que existe desde hace más de 70 años en la ciudad y fotografié a varios loncheros haciendo su trabajo con amor; para ellos era otro día más haciendo lo que más les gustaba.",
+    "En la cápsula busqué reflejar a quienes preparan lonches y están orgullosos de su vocación, ya que es algo que pasan a sus hijos como legado."
+   ],
+   "images": [
+    {
+     "src": "media/laguna/generaciones-que-trascienden/01.jpg",
+     "alt": "Experiencia lagunera",
+     "caption": "Experiencia lagunera"
+    },
+    {
+     "src": "media/laguna/generaciones-que-trascienden/02.jpg",
+     "alt": "Texturas de lo nuestro",
+     "caption": "Texturas de lo nuestro"
+    }
+   ],
+   "audio": "media/laguna/generaciones-que-trascienden/audio.mp3"
+  },
+  {
+   "campus": "chihuahua",
+   "slug": "presencia-y-ausencia",
+   "title": "Presencia y ausencia",
+   "author": "Renata",
+   "kind": "Texto e imagen",
+   "text": [
+    "## Presencia",
+    "Al retratar a las personas pasando por la calle Libertad quisimos mostrar la presencia que tienen al pasar por un lugar cultural de Chihuahua. Esta calle conecta el centro, uno de los lugares más emblemáticos de Chihuahua por su identidad cultural, con la plaza en la que se encuentra el Ángel. Buscamos resignificar cómo muchas personas pasan a diario por un lugar importante y, en vez de verlo como un elemento aislado, lo ven como parte de su cotidianidad.",
+    "## Ausencia",
+    "El Cementerio de Dolores es el más viejo de todo Chihuahua. Se fundó en 1912, pero su tumba más vieja es de 1812, porque al inicio se trasladaron muchas tumbas de un parque a este cementerio. Buscamos retratar, mediante esta fotografía, cómo en Chihuahua se vive la ausencia de las personas.",
+    "> «En su ausencia me di cuenta de lo mucho que significaba su presencia.»"
+   ],
+   "images": [
+    {
+     "src": "media/chihuahua/presencia-y-ausencia/01.jpg",
+     "alt": "Presencia: calle Libertad",
+     "caption": "Presencia: calle Libertad"
+    },
+    {
+     "src": "media/chihuahua/presencia-y-ausencia/02.jpg",
+     "alt": "Ausencia: Cementerio de Dolores",
+     "caption": "Ausencia: Cementerio de Dolores"
+    }
+   ]
+  },
+  {
+   "campus": "chihuahua",
+   "slug": "desconexion",
+   "title": "Desconexión",
+   "author": "Renata",
+   "kind": "Texto e imagen",
+   "text": [
+    "El Monumento de la Familia simboliza la conexión familiar y es un lugar muy turístico. En la fotografía se puede observar a un chico mirando su celular, ajeno a la realidad, y cómo esto puede llevar a la desconexión. Al retratar el monumento de fondo quisimos hacer un contraste: el chico refleja soledad y desconexión, y la familia, por otro lado, significa conexión. Invitamos a reflexionar sobre cómo, en un mundo hiperconectado, la mayoría de las personas se sienten desconectadas.",
+    "> «En un mundo donde conectarse a la red significa desconectarse de tu propia red.»"
+   ],
+   "images": [
+    {
+     "src": "media/chihuahua/desconexion/01.jpg",
+     "alt": "Monumento de la Familia",
+     "caption": "Monumento de la Familia"
+    }
+   ]
+  },
+  {
+   "campus": "chihuahua",
+   "slug": "cierre",
+   "title": "Cierre",
+   "author": "Renata",
+   "kind": "Texto e imagen",
+   "text": [
+    "En el cierre invitamos a reflexionar sobre cómo todos los elementos que se muestran son parte de nuestra identidad cultural chihuahuense, a pesar de los contrastes e ironías que se vieron. Cada cosa se relaciona con la ciudad, y quisimos retratar cómo se vive cada concepto en Chihuahua. En las demás estaciones, al ver conceptos tan contrastantes entre sí, pensamos que no están relacionados; sin embargo, el cierre nos sugiere que no es así.",
+    "> «Pero de alguna u otra forma nos encontramos entrelazados.»"
+   ],
+   "images": [
+    {
+     "src": "media/chihuahua/cierre/01.jpg",
+     "alt": "Quinta Gameros, Chihuahua",
+     "caption": "Quinta Gameros"
+    },
+    {
+     "src": "media/chihuahua/cierre/02.jpg",
+     "alt": "Vitrina de vitrales",
+     "caption": "Vitrina"
+    },
+    {
+     "src": "media/chihuahua/cierre/03.jpg",
+     "alt": "Detalle de la Quinta Gameros, Chihuahua"
+    },
+    {
+     "src": "media/chihuahua/cierre/04.jpg",
+     "alt": "Interior con cama de respaldo ornamentado"
+    },
+    {
+     "src": "media/chihuahua/cierre/05.jpg",
+     "alt": "Edificio histórico en el centro de Chihuahua"
+    },
+    {
+     "src": "media/chihuahua/cierre/06.jpg",
+     "alt": "Edificio con columnas en el centro de Chihuahua"
+    }
+   ]
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "video-de-alison",
+   "title": "Video de Alison",
+   "author": "Alison",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/video-de-alison/v.mp4",
+   "poster": "media/cuernavaca/video-de-alison/poster.jpg"
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "misma-vista-otro-tiempo",
+   "title": "Misma vista, otro tiempo",
+   "author": "Diego",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/misma-vista-otro-tiempo/v.mp4",
+   "poster": "media/cuernavaca/misma-vista-otro-tiempo/poster.jpg"
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "un-vistazo-a-cuernavaca",
+   "title": "Un vistazo a Cuernavaca",
+   "author": "Edgar",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/un-vistazo-a-cuernavaca/v.mp4",
+   "poster": "media/cuernavaca/un-vistazo-a-cuernavaca/poster.jpg"
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "hare-among-rabbits",
+   "title": "Hare among rabbits",
+   "author": "Juan",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/hare-among-rabbits/v.mp4",
+   "poster": "media/cuernavaca/hare-among-rabbits/poster.jpg"
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "video-de-marco",
+   "title": "Video de Marco",
+   "author": "Marco",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/video-de-marco/v.mp4",
+   "poster": "media/cuernavaca/video-de-marco/poster.jpg"
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "que-le-paso-a-la-ciudad-de-la-eterna-primavera",
+   "title": "¿Qué le pasó a la Ciudad de la Eterna Primavera?",
+   "author": "Ricardo",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/que-le-paso-a-la-ciudad-de-la-eterna-primavera/v.mp4",
+   "poster": "media/cuernavaca/que-le-paso-a-la-ciudad-de-la-eterna-primavera/poster.jpg"
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "la-sombra-del-coleccionista",
+   "title": "La sombra del coleccionista",
+   "author": "Teo",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/la-sombra-del-coleccionista/v.mp4",
+   "poster": "media/cuernavaca/la-sombra-del-coleccionista/poster.jpg"
+  },
+  {
+   "campus": "cuernavaca",
+   "slug": "recorriendo-historia-jardin-borda",
+   "title": "Recorriendo historia: Jardín Borda",
+   "author": "Valeria",
+   "kind": "Video",
+   "text": [],
+   "video": "media/cuernavaca/recorriendo-historia-jardin-borda/v.mp4",
+   "poster": "media/cuernavaca/recorriendo-historia-jardin-borda/poster.jpg"
+  }
+ ]
 }

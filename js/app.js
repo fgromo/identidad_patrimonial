@@ -14,7 +14,7 @@ fetch("data/projects.json").then(r=>r.json()).then(init);
 function init(D){
   const S=D.site, byId=Object.fromEntries(D.campuses.map(c=>[c.id,c]));
   const projs=id=>D.projects.filter(p=>p.campus===id);
-  const img0=p=>p.images&&p.images[0]?(p.images[0].src||p.images[0]):"";
+  const img0=p=>p.images&&p.images[0]?(p.images[0].src||p.images[0]):(p.poster||"");
   const page=document.body.dataset.page;
   const lines=s=>s.split(" ").map(w=>`<span class="ln">${esc(w)}</span>`).join("<br>");
 
@@ -70,9 +70,13 @@ function init(D){
     const man=$("#manifesto");
     man.innerHTML=S.manifesto.split(" ").map(w=>`<span>${esc(w)}</span>`).join(" ");
     const words=$$("span",man);
-    $("#cl").innerHTML=D.campuses.map((c,i)=>`<a class="cl" data-i="${i}" href="campus.html?c=${c.id}">${esc(c.name)}<sup>${pad2(projs(c.id).length)}/${pad2(c.expected)}</sup></a>`).join("");
-    hoverList($("#campus"),D.campuses.map(c=>{const L=projs(c.id);return{tone:c.tone,img:"",label:`${c.city} · ${L.length} de ${c.expected} proyectos`}}));
-    const pick=[...D.projects].sort(()=>Math.random()-.5).slice(0,5); /* 5 proyectos al azar en cada visita */
+    $("#cl").innerHTML=D.campuses.map((c,i)=>`<a class="cl" data-i="${i}" href="campus.html?c=${c.id}">${esc(c.name)}<sup>${pad2(projs(c.id).length)}</sup></a>`).join("");
+    hoverList($("#campus"),D.campuses.map(c=>{const L=projs(c.id);return{tone:c.tone,img:"",label:`${c.city} · ${L.length} proyectos`}}));
+    const shuf=a=>[...a].sort(()=>Math.random()-.5);
+    /* 5 proyectos al azar en cada visita: al menos uno por campus, el resto al azar */
+    const first=D.campuses.map(c=>shuf(projs(c.id))[0]).filter(Boolean);
+    const rest=shuf(D.projects.filter(p=>!first.includes(p)));
+    const pick=shuf([...first,...rest.slice(0,Math.max(0,5-first.length))]);
     $("#pl").innerHTML=pick.length?rows(pick):'<p class="empty">Los primeros proyectos se publicarán pronto.</p>';
     hoverList($("#proyectos"),peekP(pick));
     const phrase="Patrimonio inmaterial — Texto · Imagen · Sonido — ";
@@ -96,7 +100,7 @@ function init(D){
     const det=[["Reto",c.reto],["Socio formador",c.partner],["Presentación",c.event]].filter(x=>x[1]).map(x=>`<div><span class="eyebrow">${x[0]}</span><p>${esc(x[1])}</p></div>`);
     if(c.link)det.push(`<div><span class="eyebrow">${esc(c.link.label)}</span><p><a class="more" style="margin:0" href="${esc(c.link.url)}" target="_blank" rel="noopener">Ver sitio</a></p></div>`);
     $("#cdet").innerHTML=det.join("");
-    $("#cinfo").innerHTML=`${esc(c.city)}<br>${L.length} de ${c.expected} proyectos publicados`;
+    $("#cinfo").innerHTML=`${esc(c.city)}<br>${L.length} proyectos publicados`;
     $("#pl").innerHTML=L.length?rows(L):'<p class="empty">Los proyectos de este campus se publicarán pronto.</p>';
     hoverList($(".plist"),peekP(L));
   }
@@ -108,9 +112,10 @@ function init(D){
     $("#crumb").innerHTML=`<a href="campus.html?c=${c.id}">← Atrás</a><a href="index.html#campus">Campus</a><a href="campus.html?c=${c.id}">${esc(c.name)}</a><span>${esc(p.title)}</span>`;
     $("#pk").textContent=p.kind||"";$("#pt").textContent=p.title;
     $("#pm").innerHTML=`<div><span class="eyebrow">Autoría</span><p>${esc(p.author)}</p></div><div><span class="eyebrow">Campus</span><p>${esc(c.name)}</p></div><div><span class="eyebrow">Formato</span><p>${esc(p.kind||"")}</p></div>`;
-    $("#ptext").innerHTML=(p.text||[]).map(t=>`<p>${esc(t)}</p>`).join("");
+    $("#ptext").innerHTML=(p.text||[]).map(t=>t.startsWith("## ")?`<p class="eyebrow" style="margin-top:28px">${esc(t.slice(3))}</p>`:t.startsWith("> ")?`<p style="font-style:italic;border-left:1px solid currentColor;padding-left:16px">${esc(t.slice(2))}</p>`:`<p>${esc(t)}</p>`).join("");
     const imgs=(p.images||[]).map(m=>{m=typeof m==="string"?{src:m}:m;return `<figure><img src="${esc(m.src)}" alt="${esc(m.alt||p.title)}" loading="lazy">${m.caption?`<figcaption class="eyebrow" style="margin-top:8px">${esc(m.caption)}</figcaption>`:""}</figure>`});
-    $("#pgal").innerHTML=imgs.length?imgs.join(""):`<div class="ph" style="--tone:${c.tone}">Imagen · pendiente</div><div class="ph" style="--tone:${c.tone}">Imagen · pendiente</div>`;
+    const vid=p.video?[`<figure style="grid-column:1/-1"><video controls playsinline preload="metadata" ${p.poster?`poster="${esc(p.poster)}"`:""} src="${esc(p.video)}" style="width:100%;display:block;background:#000"></video></figure>`]:[];
+    $("#pgal").innerHTML=(vid.length||imgs.length)?vid.concat(imgs).join(""):`<div class="ph" style="--tone:${c.tone}">Imagen · pendiente</div><div class="ph" style="--tone:${c.tone}">Imagen · pendiente</div>`;
     if(p.audio)player($("#pside"),p.audio);
     const nx=L[i+1];
     const nxt=$("#next");
