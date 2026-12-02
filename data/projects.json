@@ -614,9 +614,34 @@
    ]
   },
   {
+   "campus": "chihuahua",
+   "slug": "union-separacion-conexion",
+   "title": "Unión, separación y conexión",
+   "author": "Carmen",
+   "kind": "Imagen",
+   "text": [],
+   "images": [
+    {
+     "src": "media/chihuahua/union-separacion-conexion/01.jpg",
+     "alt": "Una mujer abraza a una niña, ambas con ropa tradicional de colores",
+     "caption": "Unión"
+    },
+    {
+     "src": "media/chihuahua/union-separacion-conexion/02.jpg",
+     "alt": "Dos jóvenes de pie en un paisaje semidesértico, sin tocarse",
+     "caption": "Separación"
+    },
+    {
+     "src": "media/chihuahua/union-separacion-conexion/03.jpg",
+     "alt": "Dos atletas se abrazan después de una competencia",
+     "caption": "Conexión"
+    }
+   ]
+  },
+  {
    "campus": "cuernavaca",
    "slug": "video-de-alison",
-   "title": "Video de Alison",
+   "title": "Pintando color",
    "author": "Alison",
    "kind": "Video",
    "text": [],
@@ -637,7 +662,7 @@
    "campus": "cuernavaca",
    "slug": "un-vistazo-a-cuernavaca",
    "title": "Un vistazo a Cuernavaca",
-   "author": "Edgar",
+   "author": "Alejandro",
    "kind": "Video",
    "text": [],
    "video": "media/cuernavaca/un-vistazo-a-cuernavaca/v.mp4",
@@ -646,7 +671,7 @@
   {
    "campus": "cuernavaca",
    "slug": "hare-among-rabbits",
-   "title": "Hare among rabbits",
+   "title": "Hare among Rabbits",
    "author": "Juan",
    "kind": "Video",
    "text": [],
@@ -656,7 +681,7 @@
   {
    "campus": "cuernavaca",
    "slug": "video-de-marco",
-   "title": "Video de Marco",
+   "title": "Entre callejones y campanas",
    "author": "Marco",
    "kind": "Video",
    "text": [],
@@ -666,7 +691,7 @@
   {
    "campus": "cuernavaca",
    "slug": "que-le-paso-a-la-ciudad-de-la-eterna-primavera",
-   "title": "¿Qué le pasó a la Ciudad de la Eterna Primavera?",
+   "title": "¿Qué le pasó a la ciudad de la eterna primavera?",
    "author": "Ricardo",
    "kind": "Video",
    "text": [],
@@ -686,7 +711,7 @@
   {
    "campus": "cuernavaca",
    "slug": "recorriendo-historia-jardin-borda",
-   "title": "Recorriendo historia: Jardín Borda",
+   "title": "Recorriendo la historia",
    "author": "Valeria",
    "kind": "Video",
    "text": [],
