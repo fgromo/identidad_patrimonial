@@ -132,3 +132,12 @@ img{max-width:100%;display:block}
 .cdet{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(20px,3vw,48px);margin:0 var(--pad);border-top:1px solid var(--ink);padding:18px 0 0}
 .cdet p{font-size:clamp(18px,1.5vw,22px);margin-top:6px;line-height:1.3}
 
+
+.pitems{display:block}
+.pitems .pside{display:none}
+.pitems .ptext{max-width:900px}
+.pitems .pgal{gap:clamp(40px,5vw,80px);margin-top:clamp(24px,3vw,48px)}
+.pitem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,3.4vw,56px);align-items:start}
+.pitem h2{font-family:inherit;font-weight:700;font-size:clamp(28px,3vw,44px);line-height:1.05;margin:8px 0 16px;text-transform:uppercase}
+.pitem p:not(.eyebrow){font-size:clamp(18px,1.4vw,22px);line-height:1.45;margin-bottom:1.1em}
+@media(max-width:800px){.pitem{grid-template-columns:1fr}}
