@@ -10,7 +10,7 @@
    "id": "chihuahua",
    "name": "Chihuahua",
    "city": "Chihuahua",
-   "intro": "Entrelazados: fotografías, registros sonoros y relatos situados para reconocer los contrastes de la vida cotidiana de Chihuahua.",
+   "intro": "Entrelazados: exposición colectiva de fotografías y relatos situados que reconoce los contrastes de la vida cotidiana de Chihuahua, en tres estaciones (ausencia y presencia, separación y unión, conexión y desconexión) y un cierre.",
    "tone": "#625D59",
    "reto": "Entrelazados. Identidad y patrimonio a través de la fotografía, el sonido e historias situadas en la ciudad de Chihuahua.",
    "partner": "Casa Chihuahua, Centro de Patrimonio Cultural"
@@ -532,109 +532,118 @@
   },
   {
    "campus": "chihuahua",
-   "slug": "presencia-y-ausencia",
-   "title": "Presencia y ausencia",
+   "slug": "ausencia-y-presencia",
+   "title": "Ausencia y presencia",
    "author": "Renata",
    "kind": "Texto e imagen",
    "text": [
-    "## Presencia",
-    "Al retratar a las personas pasando por la calle Libertad quisimos mostrar la presencia que tienen al pasar por un lugar cultural de Chihuahua. Esta calle conecta el centro, uno de los lugares más emblemáticos de Chihuahua por su identidad cultural, con la plaza en la que se encuentra el Ángel. Buscamos resignificar cómo muchas personas pasan a diario por un lugar importante y, en vez de verlo como un elemento aislado, lo ven como parte de su cotidianidad.",
+    "> «En su ausencia pude notar lo mucho que significaba su presencia.»",
     "## Ausencia",
     "El Cementerio de Dolores es el más viejo de todo Chihuahua. Se fundó en 1912, pero su tumba más vieja es de 1812, porque al inicio se trasladaron muchas tumbas de un parque a este cementerio. Buscamos retratar, mediante esta fotografía, cómo en Chihuahua se vive la ausencia de las personas.",
-    "> «En su ausencia me di cuenta de lo mucho que significaba su presencia.»"
+    "## Presencia",
+    "Al retratar a las personas pasando por la calle Libertad quisimos mostrar la presencia que tienen al pasar por un lugar cultural de Chihuahua. Esta calle conecta el centro, uno de los lugares más emblemáticos de Chihuahua por su identidad cultural, con la plaza en la que se encuentra el Ángel. Buscamos resignificar cómo muchas personas pasan a diario por un lugar importante y, en vez de verlo como un elemento aislado, lo ven como parte de su cotidianidad."
    ],
    "images": [
     {
-     "src": "media/chihuahua/presencia-y-ausencia/01.jpg",
-     "alt": "Presencia: calle Libertad",
-     "caption": "Presencia: calle Libertad"
+     "src": "media/chihuahua/ausencia-y-presencia/01.jpg",
+     "alt": "Estatuas y tumbas en el Cementerio de Dolores, Chihuahua",
+     "caption": "Ausencia: Cementerio de Dolores"
     },
     {
-     "src": "media/chihuahua/presencia-y-ausencia/02.jpg",
-     "alt": "Ausencia: Cementerio de Dolores",
-     "caption": "Ausencia: Cementerio de Dolores"
+     "src": "media/chihuahua/ausencia-y-presencia/02.jpg",
+     "alt": "Personas caminando por la calle Libertad, Chihuahua",
+     "caption": "Presencia: calle Libertad"
     }
    ]
   },
   {
    "campus": "chihuahua",
-   "slug": "desconexion",
-   "title": "Desconexión",
-   "author": "Renata",
+   "slug": "separacion-y-union",
+   "title": "Separación y unión",
+   "author": "Carmen",
    "kind": "Texto e imagen",
    "text": [
-    "El Monumento de la Familia simboliza la conexión familiar y es un lugar muy turístico. En la fotografía se puede observar a un chico mirando su celular, ajeno a la realidad, y cómo esto puede llevar a la desconexión. Al retratar el monumento de fondo quisimos hacer un contraste: el chico refleja soledad y desconexión, y la familia, por otro lado, significa conexión. Invitamos a reflexionar sobre cómo, en un mundo hiperconectado, la mayoría de las personas se sienten desconectadas.",
-    "> «En un mundo donde conectarse a la red significa desconectarse de tu propia red.»"
+    "> Raíces que unen, caminos que separan",
+    "## Unión",
+    "Imagen tomada en la sierra Tarahumara a una familia rarámuri. El concepto es la unión, en específico la familiar. En la cultura chihuahuense la unión se representa de diferentes formas; una de ellas es la unión de las comunidades de los pueblos originarios. No es la única, pero es la que sigue intacta a pesar de la globalización.",
+    "## Separación",
+    "Esta fotografía fue tomada en una importante carretera de Chihuahua, la Panamericana. Aquí se busca simbolizar las separaciones que existen en nuestro estado: Chihuahua es uno de los estados con los índices más altos de divorcios. El lugar donde fue tomada también comunica esta separación, pues es una de las carreteras más transitadas por migrantes, al ser frontera con Estados Unidos. La fotografía proviene del cortometraje «Oda a mi tierra», también realizado para el Tec de Monterrey por la autora."
    ],
    "images": [
     {
-     "src": "media/chihuahua/desconexion/01.jpg",
-     "alt": "Monumento de la Familia",
-     "caption": "Monumento de la Familia"
+     "src": "media/chihuahua/separacion-y-union/01.jpg",
+     "alt": "Una mujer rarámuri abraza a una niña, ambas con ropa tradicional de colores",
+     "caption": "Unión"
+    },
+    {
+     "src": "media/chihuahua/separacion-y-union/02.jpg",
+     "alt": "Dos jóvenes de pie en un paisaje semidesértico, sin tocarse",
+     "caption": "Separación"
     }
    ]
   },
   {
    "campus": "chihuahua",
-   "slug": "cierre",
-   "title": "Cierre",
-   "author": "Renata",
+   "slug": "conexion-y-desconexion",
+   "title": "Conexión y desconexión",
+   "author": "Carmen y Renata",
    "kind": "Texto e imagen",
    "text": [
-    "En el cierre invitamos a reflexionar sobre cómo todos los elementos que se muestran son parte de nuestra identidad cultural chihuahuense, a pesar de los contrastes e ironías que se vieron. Cada cosa se relaciona con la ciudad, y quisimos retratar cómo se vive cada concepto en Chihuahua. En las demás estaciones, al ver conceptos tan contrastantes entre sí, pensamos que no están relacionados; sin embargo, el cierre nos sugiere que no es así.",
-    "> «Pero de alguna u otra forma nos encontramos entrelazados.»"
+    "> «En un mundo donde conectarse a la red significa desconectarse de tu propia red.»",
+    "## Conexión (Carmen)",
+    "Esta fotografía fue tomada en la Estatal Conade Chihuahua de 2026, la competencia más importante del estado para quienes practican este deporte. Buscamos mostrar la pasión que nos conecta, en este caso con el deporte. Fue tomada en uno de los parques icónicos de Chihuahua, La Deportiva.",
+    "## Desconexión (Renata)",
+    "El Monumento de la Familia simboliza la conexión familiar y es un lugar muy turístico. En la fotografía se puede observar a un chico mirando su celular, ajeno a la realidad, y cómo esto puede llevar a la desconexión. Al retratar el monumento de fondo quisimos hacer un contraste: el chico refleja soledad y desconexión, y la familia, por otro lado, significa conexión. Invitamos a reflexionar sobre cómo, en un mundo hiperconectado, la mayoría de las personas se sienten desconectadas."
    ],
    "images": [
     {
-     "src": "media/chihuahua/cierre/01.jpg",
+     "src": "media/chihuahua/conexion-y-desconexion/01.jpg",
+     "alt": "Dos atletas se abrazan después de una competencia",
+     "caption": "Conexión: Estatal Conade Chihuahua 2026"
+    },
+    {
+     "src": "media/chihuahua/conexion-y-desconexion/02.jpg",
+     "alt": "Un joven mira su celular frente al Monumento de la Familia",
+     "caption": "Desconexión: Monumento de la Familia"
+    }
+   ]
+  },
+  {
+   "campus": "chihuahua",
+   "slug": "entrelazados",
+   "title": "Entrelazados",
+   "author": "Renata",
+   "kind": "Texto e imagen",
+   "text": [
+    "> «Pero de alguna u otra forma nos encontramos entrelazados.»",
+    "Por último, invitamos a reflexionar sobre cómo todos los elementos que se muestran son parte de nuestra identidad cultural chihuahuense, a pesar de los contrastes e ironías que se vieron. Cada cosa se relaciona con la ciudad, y quisimos retratar cómo se vive cada concepto en Chihuahua. Al ver elementos tan contrastantes entre sí pensamos que no están relacionados; sin embargo, están arraigados a nuestra identidad chihuahuense."
+   ],
+   "images": [
+    {
+     "src": "media/chihuahua/entrelazados/01.jpg",
      "alt": "Quinta Gameros, Chihuahua",
      "caption": "Quinta Gameros"
     },
     {
-     "src": "media/chihuahua/cierre/02.jpg",
+     "src": "media/chihuahua/entrelazados/02.jpg",
      "alt": "Vitrina de vitrales",
      "caption": "Vitrina"
     },
     {
-     "src": "media/chihuahua/cierre/03.jpg",
+     "src": "media/chihuahua/entrelazados/03.jpg",
      "alt": "Detalle de la Quinta Gameros, Chihuahua"
     },
     {
-     "src": "media/chihuahua/cierre/04.jpg",
+     "src": "media/chihuahua/entrelazados/04.jpg",
      "alt": "Interior con cama de respaldo ornamentado"
     },
     {
-     "src": "media/chihuahua/cierre/05.jpg",
+     "src": "media/chihuahua/entrelazados/05.jpg",
      "alt": "Edificio histórico en el centro de Chihuahua"
     },
     {
-     "src": "media/chihuahua/cierre/06.jpg",
+     "src": "media/chihuahua/entrelazados/06.jpg",
      "alt": "Edificio con columnas en el centro de Chihuahua"
-    }
-   ]
-  },
-  {
-   "campus": "chihuahua",
-   "slug": "union-separacion-conexion",
-   "title": "Unión, separación y conexión",
-   "author": "Carmen",
-   "kind": "Imagen",
-   "text": [],
-   "images": [
-    {
-     "src": "media/chihuahua/union-separacion-conexion/01.jpg",
-     "alt": "Una mujer abraza a una niña, ambas con ropa tradicional de colores",
-     "caption": "Unión"
-    },
-    {
-     "src": "media/chihuahua/union-separacion-conexion/02.jpg",
-     "alt": "Dos jóvenes de pie en un paisaje semidesértico, sin tocarse",
-     "caption": "Separación"
-    },
-    {
-     "src": "media/chihuahua/union-separacion-conexion/03.jpg",
-     "alt": "Dos atletas se abrazan después de una competencia",
-     "caption": "Conexión"
     }
    ]
   },
