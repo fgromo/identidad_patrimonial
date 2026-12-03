@@ -116,6 +116,10 @@ function init(D){
     const imgs=(p.images||[]).map(m=>{m=typeof m==="string"?{src:m}:m;return `<figure><img src="${esc(m.src)}" alt="${esc(m.alt||p.title)}" loading="lazy">${m.caption?`<figcaption class="eyebrow" style="margin-top:8px">${esc(m.caption)}</figcaption>`:""}</figure>`});
     const vid=p.video?[`<figure style="grid-column:1/-1"><video controls playsinline preload="metadata" ${p.poster?`poster="${esc(p.poster)}"`:""} src="${esc(p.video)}" style="width:100%;display:block;background:#000"></video></figure>`]:[];
     $("#pgal").innerHTML=(vid.length||imgs.length)?vid.concat(imgs).join(""):`<div class="ph" style="--tone:${c.tone}">Imagen · pendiente</div><div class="ph" style="--tone:${c.tone}">Imagen · pendiente</div>`;
+    if(p.items){
+      $(".pgrid").classList.add("pitems");
+      $("#pgal").innerHTML=p.items.map(it=>`<article class="pitem"><figure><img src="${esc(it.image.src)}" alt="${esc(it.image.alt||it.title)}" loading="lazy"></figure><div><p class="eyebrow">Autoría: ${esc(it.author)}</p><h2>${esc(it.title)}</h2>${it.text.map(t=>`<p>${esc(t)}</p>`).join("")}</div></article>`).join("");
+    }
     if(p.audio)player($("#pside"),p.audio);
     const nx=L[i+1];
     const nxt=$("#next");
