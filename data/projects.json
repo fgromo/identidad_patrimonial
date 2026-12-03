@@ -674,30 +674,9 @@
    ],
    "images": [
     {
-     "src": "media/chihuahua/entrelazados/01.jpg",
-     "alt": "Quinta Gameros, Chihuahua",
-     "caption": "Quinta Gameros"
-    },
-    {
-     "src": "media/chihuahua/entrelazados/02.jpg",
-     "alt": "Vitrina de vitrales",
-     "caption": "Vitrina"
-    },
-    {
-     "src": "media/chihuahua/entrelazados/03.jpg",
-     "alt": "Detalle de la Quinta Gameros, Chihuahua"
-    },
-    {
-     "src": "media/chihuahua/entrelazados/04.jpg",
-     "alt": "Interior con cama de respaldo ornamentado"
-    },
-    {
-     "src": "media/chihuahua/entrelazados/05.jpg",
-     "alt": "Edificio histórico en el centro de Chihuahua"
-    },
-    {
-     "src": "media/chihuahua/entrelazados/06.jpg",
-     "alt": "Edificio con columnas en el centro de Chihuahua"
+     "src": "media/chihuahua/entrelazados/collage.jpg",
+     "alt": "Collage con las fotografías de la exposición Entrelazados: paisajes, edificios históricos, un cementerio, personas rarámuri y deportistas",
+     "caption": "Collage de Renata con las fotografías de la exposición"
     }
    ]
   },
